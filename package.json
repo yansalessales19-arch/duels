@@ -1,0 +1,1 @@
+{"name":"duelo-1v1","version":"1.0.0","scripts":{"start":"node server.js"},"engines":{"node":"22.x"},"dependencies":{"ws":"8.18.0","three":"0.128.0"}}
